@@ -1,0 +1,29 @@
+.mySwiper {
+  position: relative;
+  padding-bottom: 0;
+}
+
+.mySwiper .swiper-pagination {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+}
+
+.mySwiper .swiper-slide {
+  height: auto;
+}
+
+.mySwiper .swiper-pagination-bullet {
+  width: 30px;
+  height: 30px;
+  flex-direction: column;
+  background: #bdbdbd;
+  opacity: 1;
+  transition: background 0.25s ease;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+  background: #ff6600;
+}
